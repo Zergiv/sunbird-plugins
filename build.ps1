@@ -57,6 +57,7 @@ try {
       $wasm = Join-Path $dist "$name.wasm"
       $wasmVersioned = Join-Path $dist "$name-$version.wasm"
       Copy-Item $wasm $wasmVersioned -Force
+      Copy-Item $wasm (Join-Path $plugin.FullName "$name.wasm") -Force
 
       $tag = "v$version"
       $base = "https://github.com/$repo/releases/download/$tag"
@@ -67,19 +68,6 @@ try {
          url = "$base/$name-$version.wasm"
          sha256 = (Get-FileHash $wasmVersioned -Algorithm SHA256).Hash.ToLowerInvariant()
       }
-
-      $jsSource = Join-Path $plugin.FullName "$name.js"
-      if (Test-Path $jsSource) {
-         $js = Join-Path $dist "$name-$version.js"
-         Copy-Item $jsSource $js -Force
-         $index += [ordered]@{
-            name = "$name-js"
-            description = "$description (JavaScript)"
-            format = "js"
-            url = "$base/$name-$version.js"
-            sha256 = (Get-FileHash $js -Algorithm SHA256).Hash.ToLowerInvariant()
-         }
-      }
    }
 } finally {
    $env:Path = $oldPath
@@ -87,8 +75,8 @@ try {
 }
 
 $json = ConvertTo-Json -InputObject @($index) -Depth 4
-if ($index.Count -eq 1) {
-   $json = ConvertTo-Json -InputObject @($index) -Depth 4
+if ($index.Count -eq 1 -and -not $json.TrimStart().StartsWith("[")) {
+   $json = "[`n$json`n]"
 }
 [IO.File]::WriteAllText((Join-Path $dist "external.json"), $json.Trim() + "`n")
 Write-Host "Wrote dist\external.json ($($index.Count) entries)"

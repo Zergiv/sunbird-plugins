@@ -1,5 +1,5 @@
 // @description Adds Copy User URL to user and message menus
-// @version 1.0.0
+// @version 1.0.1
 // @author castdrian, Zergiv2
 
 function userUrl(id) {
@@ -12,6 +12,7 @@ function copyUserUrl(id) {
     return;
   }
   phoenix.ui.copy(userUrl(id));
+  phoenix.ui.toast("URL copied");
 }
 
 phoenix.ui.addMenuAction?.({

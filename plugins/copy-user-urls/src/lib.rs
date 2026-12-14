@@ -30,9 +30,9 @@ fn user_url(id: u64) -> String {
    format!("https://discord.com/users/{id}")
 }
 
-/// Clipboard write has no result from the host, so this does not toast success.
 fn copy_user_url(id: u64) {
    copy(&user_url(id));
+   toast("URL copied");
 }
 
 thread_local! {
@@ -45,7 +45,7 @@ struct CopyUserUrls;
    tags: Hook,
    grants: [],
    description: "Adds Copy User URL to user and message menus",
-   version: "1.0.0",
+   version: "1.0.1",
    author: "castdrian, Zergiv2",
 )]
 impl Plugin for CopyUserUrls {
