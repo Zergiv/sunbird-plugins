@@ -1,32 +1,60 @@
-# Zergiv2 plugins
+# Zergiv Plugins
 
-A Sunbird catalog. Add it once and plugins update on their own.
+> Un catálogo de plugins para Sunbird. Agrega el repositorio una sola vez y las actualizaciones estarán disponibles automáticamente.
 
-## Install
+## Instalación
 
-### Repository
+### Recomendado: agregar el repositorio
 
-1. Open **Settings → Sunbird → Plugin Catalog**.
-2. Press **+ Repository**.
-3. Type `Zergiv/sunbird-plugins` and confirm.
-4. Install **copy-user-urls** or **quick-mention**.
+| Paso | Acción |
+| --- | --- |
+| 1 | Abre **Configuración → Sunbird → Catálogo de plugins**. |
+| 2 | Selecciona **Agregar repositorio**. |
+| 3 | Ingresa `Zergiv/sunbird-plugins` y confirma. |
+| 4 | Instala **copy-user-urls** o **quick-mention** desde el catálogo. |
 
-New versions show up when you press **Refresh** and when Sunbird checks for updates.
+Las nuevas versiones aparecen al seleccionar **Actualizar** o cuando Sunbird comprueba si hay actualizaciones.
 
-### Manual
+### Instalación manual
 
-Open **Install Plugin from URL** and paste one of these:
+También puedes instalar cada plugin mediante su archivo individual:
 
-https://raw.githubusercontent.com/Zergiv/sunbird-plugins/main/plugins/copy-user-urls/copy-user-urls.wasm
+| Plugin | Archivo |
+| --- | --- |
+| **copy-user-urls** | [Descargar copy-user-urls.wasm](https://raw.githubusercontent.com/Zergiv/sunbird-plugins/main/plugins/copy-user-urls/copy-user-urls.wasm) |
+| **quick-mention** | [Descargar quick-mention.wasm](https://raw.githubusercontent.com/Zergiv/sunbird-plugins/main/plugins/quick-mention/quick-mention.wasm) |
 
-https://raw.githubusercontent.com/Zergiv/sunbird-plugins/main/plugins/quick-mention/quick-mention.wasm
+> [!IMPORTANT]
+> Las instalaciones manuales no reciben actualizaciones automáticas. Para mantenerlos actualizados, utiliza el catálogo del repositorio.
 
-That install does not update later. Use the repository for that.
+## Plugins disponibles
 
-**copy-user-urls** adds **Copy User URL** to a person's menu and **Copy author URL** to a message menu. It copies `https://discord.com/users/<id>`.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Port of [CopyUserURLs](https://github.com/Vendicated/Vencord/tree/main/src/plugins/copyUserURLs) by castdrian.
+### copy-user-urls
 
-**quick-mention** adds **Quick Mention** to the message menu. It types `<@id>` into the message box.
+Agrega opciones rápidas para copiar enlaces directos a usuarios y autores.
 
-Port of [QuickMention](https://github.com/Vendicated/Vencord/tree/main/src/plugins/quickMention) by kemo.
+- **Copiar URL de usuario** en el menú de perfil.
+- **Copiar URL del autor** en el menú de mensajes.
+- Genera enlaces con el formato `https://discord.com/users/<id>`.
+
+**Origen:** Port de [CopyUserURLs](https://github.com/Vendicated/Vencord/tree/main/src/plugins/copyUserURLs), creado por castdrian.
+
+</td>
+<td width="50%" valign="top">
+
+### quick-mention
+
+Agrega una acción práctica para mencionar a alguien sin escribir su identificador.
+
+- **Quick Mention** aparece en el menú de mensajes.
+- Inserta automáticamente `<@id>` en el cuadro de texto.
+
+**Origen:** Port de [QuickMention](https://github.com/Vencicated/Vencord/tree/main/src/plugins/quickMention), creado por kemo.
+
+</td>
+</tr>
+</table>
