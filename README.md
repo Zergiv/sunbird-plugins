@@ -53,7 +53,7 @@ Agrega una acción práctica para mencionar a alguien sin escribir su identifica
 - **Quick Mention** aparece en el menú de mensajes.
 - Inserta automáticamente `<@id>` en el cuadro de texto.
 
-**Origen:** Port de [QuickMention](https://github.com/Vencicated/Vencord/tree/main/src/plugins/quickMention), creado por kemo.
+**Origen:** Port de [QuickMention](https://github.com/Vendicated/Vencord/tree/main/src/plugins/quickMention), creado por kemo.
 
 </td>
 </tr>
