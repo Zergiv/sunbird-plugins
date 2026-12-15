@@ -13,19 +13,26 @@ Sunbird checks the catalog for updates. Select **Refresh** in the Plugin Catalog
 
 ## Available plugins
 
-| Plugin | Version | Description |
-| --- | --- | --- |
-| [copy-user-urls](plugins/copy-user-urls) | 1.0.1 | Adds Copy User URL to user and message menus. |
-| [quick-mention](plugins/quick-mention) | 1.0.0 | Adds Quick Mention to the message menu. |
+| Plugin | Version | Description | Original plugin / author |
+| --- | --- | --- | --- |
+| [copy-user-urls](plugins/copy-user-urls) | 1.0.1 | Adds Copy User URL to user and message menus. | [CopyUserURLs](https://github.com/Vendicated/Vencord/tree/main/src/plugins/copyUserURLs) by castdrian |
+| [quick-mention](plugins/quick-mention) | 1.0.0 | Adds Quick Mention to the message menu. | [QuickMention](https://github.com/Vendicated/Vencord/tree/main/src/plugins/quickMention) by kemo |
 
 ## Install a plugin manually
 
-Open **Install Plugin from URL** and paste the URL for one plugin:
+Open **Install Plugin from URL**, then copy the URL for the plugin you want:
 
-| Plugin | URL |
-| --- | --- |
-| copy-user-urls 1.0.1 | `https://raw.githubusercontent.com/Zergiv/sunbird-plugins/main/plugins/copy-user-urls/copy-user-urls.wasm` |
-| quick-mention 1.0.0 | `https://raw.githubusercontent.com/Zergiv/sunbird-plugins/main/plugins/quick-mention/quick-mention.wasm` |
+### copy-user-urls 1.0.1
+
+```text
+https://raw.githubusercontent.com/Zergiv/sunbird-plugins/main/plugins/copy-user-urls/copy-user-urls.wasm
+```
+
+### quick-mention 1.0.0
+
+```text
+https://raw.githubusercontent.com/Zergiv/sunbird-plugins/main/plugins/quick-mention/quick-mention.wasm
+```
 
 Manual installations do not receive updates from the catalog. To receive update notifications and version changes, install plugins through the repository.
 
