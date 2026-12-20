@@ -1,6 +1,8 @@
 # Sunbird Plugins
 
-This repository provides a plugin catalog for Sunbird. Add the repository once to browse and install plugins from Sunbird.
+This repository provides a personal plugin catalog for Sunbird. Add the repository once to browse and install plugins from Sunbird.
+
+> **Both plugins below are now in the official Sunbird catalog.** Install them from the official catalog instead to receive official updates. If you already installed them from `Zergiv/sunbird-plugins`, Sunbird keeps updates pinned to the repository you installed from—remove them and reinstall from the official catalog to switch.
 
 ## Install the catalog
 
@@ -13,10 +15,10 @@ Sunbird checks the catalog for updates. Select **Refresh** in the Plugin Catalog
 
 ## Available plugins
 
-| Plugin | Version | Description | Original plugin / author |
-| --- | --- | --- | --- |
-| [copy-user-urls](plugins/copy-user-urls) | 1.0.1 | Adds Copy User URL to user and message menus. | [CopyUserURLs](https://github.com/Vendicated/Vencord/tree/main/src/plugins/copyUserURLs) by castdrian |
-| [quick-mention](plugins/quick-mention) | 1.0.0 | Adds Quick Mention to the message menu. | [QuickMention](https://github.com/Vendicated/Vencord/tree/main/src/plugins/quickMention) by kemo |
+| Plugin | Version | Status | Description | Original plugin / author |
+| --- | --- | --- | --- | --- |
+| [copy-user-urls](plugins/copy-user-urls) | 1.0.1 | [In official catalog](https://github.com/sunbird-tools/sunbird/tree/main/plugins/copy-user-urls) | Adds Copy User URL to user and message menus. | [CopyUserURLs](https://github.com/Vendicated/Vencord/tree/main/src/plugins/copyUserURLs) by castdrian |
+| [quick-mention](plugins/quick-mention) | 1.0.0 | [In official catalog](https://github.com/sunbird-tools/sunbird/tree/main/plugins/quick-mention) | Adds Quick Mention to the message menu. | [QuickMention](https://github.com/Vendicated/Vencord/tree/main/src/plugins/quickMention) by kemo |
 
 ## Install a plugin manually
 
@@ -34,7 +36,7 @@ https://raw.githubusercontent.com/Zergiv/sunbird-plugins/main/plugins/copy-user-
 https://raw.githubusercontent.com/Zergiv/sunbird-plugins/main/plugins/quick-mention/quick-mention.wasm
 ```
 
-Manual installations do not receive updates from the catalog. To receive update notifications and version changes, install plugins through the repository.
+Manual installations do not receive updates from the catalog. To receive update notifications and version changes, install plugins through the official catalog or a repository.
 
 ## Build the catalog
 
